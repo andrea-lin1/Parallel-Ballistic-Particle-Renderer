@@ -1,0 +1,3 @@
+/Users/andrealin/Downloads/cs_classes/csci596/love-in-disguise-sprinkler-scene/build/CMakeFiles/sprinkler_scene.dir
+/Users/andrealin/Downloads/cs_classes/csci596/love-in-disguise-sprinkler-scene/build/CMakeFiles/edit_cache.dir
+/Users/andrealin/Downloads/cs_classes/csci596/love-in-disguise-sprinkler-scene/build/CMakeFiles/rebuild_cache.dir
